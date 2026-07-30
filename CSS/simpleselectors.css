@@ -1,0 +1,59 @@
+
+/* Id Selector */
+#para{
+    color: gold;
+}
+
+/* Class Selector */
+
+.head{
+    color: chartreuse;
+}
+
+/* Element selector */
+
+p{
+    color: darkblue;
+}
+
+/* Groupingg Selector */
+
+#para,.head,p{
+    font-style: italic;
+}
+
+/* Universa selector */
+
+*{
+    background-color: aqua;
+}
+
+
+/* combinator selector */
+
+/* Descendent seletor */
+
+div p{
+    color: blue;
+
+}
+
+/* child Cs */
+
+div>p{
+    background-color: aqua;
+
+}
+
+/* adjecent sibling cs*/
+
+div+p{
+    color: gold;
+
+}
+
+/* General sibling Cs */
+
+div~p{
+    background-color: burlywood;    
+}
