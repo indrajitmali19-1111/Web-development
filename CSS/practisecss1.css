@@ -1,0 +1,56 @@
+/* Id selector */
+
+#h1{
+    color: chartreuse;
+}
+
+/* class selector */
+
+.head{
+    color: rgb(236, 118, 7);
+}
+
+/* simple selector */
+
+header{
+    font-style: italic;
+}
+
+/* Group selector */
+
+#h1,.head,header{
+    background-color: aqua;
+}
+
+
+/* Universal selector */
+
+*{
+    background-color: aliceblue;
+
+}
+
+
+ /* Combinattor selector */
+
+ /* Descendent Combinator selecter */
+
+ div p{
+    font-style: italic;
+    font-size: 30px;
+ }
+
+ /* Child Cobinator Selector */
+
+ div>p>h1{
+    color: dimgray;
+ }
+
+
+ /* Psudo CS */
+ input:focus{
+    color: blueviolet;
+ }
+
+ 
+ 
