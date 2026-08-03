@@ -1,0 +1,72 @@
+
+/* Text properties For Css */
+
+
+p{
+    color: blue;
+    text-indent: 500px;
+    text-decoration: underline;
+    text-decoration-style: double ;
+    text-decoration-color: aqua ;
+    text-transform: capitalize ;
+
+}
+
+h1{
+    text-align: center;
+    text-shadow: 20px 30px 5px red;
+}
+
+/* Font Properties */
+
+div{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    font-weight: bolder;
+    font-variant: small-caps;
+    font-style: inherit;
+}
+
+
+/* Background Properties */
+
+section{
+    height: 90vh;
+    width: 100%;
+    /* background-color: aliceblue; */
+    /* background: linear-gradient(red,black ,red); */
+    /* background: radial-gradient(red,black,red); */
+    background-image: url("/HTML/Cognizant-Logo.png"),url("/HTML/google.jpg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-blend-mode: multiply;
+}
+h2{
+
+    display: flex;
+}
+
+
+article{
+    height: 400px;
+    width: 400px;
+    background:linear-gradient(red,white,red);
+    /* padding-top: 150px; */
+
+    padding: 100px 100px 100px 100px ;
+    margin-top: 200px;
+    margin-right: 200px;
+    /* margin-left: 200px; */
+
+    border-style: double;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    float: right;
+    opacity: 1.5;
+    box-shadow: 50px 50px 50px 50px black;
+
+
+}
