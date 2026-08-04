@@ -1,0 +1,29 @@
+nav{
+    background-color: #551d1d;
+    border-radius: 20px;
+    padding-bottom: 1px;
+}
+
+ul{
+
+}
+
+li{
+    float: left;
+    list-style: none;
+    padding: 3px 3px;
+   
+}
+
+li a{
+    margin: 13px 20px;
+    text-decoration: none;
+    color: aqua;
+    padding-bottom: 3px;
+}
+
+div input{
+    float: right;
+    color: ;
+}
+

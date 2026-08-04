@@ -1,0 +1,13 @@
+nav{
+    height: 55px;
+    width: 100%;
+    background-color: brown;
+}
+
+article{
+    height: 55px;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+}
