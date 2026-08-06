@@ -1,0 +1,28 @@
+#container{
+    height: 400px;
+    width: 400px;
+
+}
+
+img{
+    height: 400px;
+    width: 400Px;
+
+
+
+}
+
+.over{
+    height: 400px;
+    width: 400px;
+    position: absolute;
+    top: 6px;
+    background-color: black;
+    opacity: 0.8;
+
+}
+
+#container .over:hover{
+    opacity: 0;
+
+}

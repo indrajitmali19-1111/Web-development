@@ -1,0 +1,42 @@
+di{
+    height: 300px;
+    width: 300px;
+
+}
+
+#img1{
+    height: 300px;
+    width: 300px;
+    animation: image  10s ease-in-out 2s infinite;
+    float: inline-start;
+}
+
+#img2{
+    height: 300px;
+    width: 300px;
+    animation: image1  10s ease-in-out 2s infinite;
+    float: left;
+
+}
+
+@keyframes image1 {
+
+    10%{
+        
+        margin-top: 300px;
+        margin-left: 500px;
+
+    }
+    
+}
+
+@keyframes image2 {
+
+    10%{
+        position: absolute;
+        margin-top: 300px;
+        margin-right: 500px;
+
+    }
+    
+}

@@ -1,0 +1,25 @@
+nav{
+    height: 55px;
+    width: 100%;
+    background-color: black;
+    border-radius: 10px;
+}
+
+a{
+    color: whitesmoke;
+    text-decoration: none;
+
+}
+
+article{
+    height: 55px;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+}
+
+img{
+    height: auto;
+    width: 10%;
+}
