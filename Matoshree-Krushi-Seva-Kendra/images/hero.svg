@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#cfe8cf"/>
+<circle cx="180" cy="150" r="95" fill="#198754" opacity=".18"/>
+<circle cx="1030" cy="560" r="140" fill="#8bc34a" opacity=".18"/>
+<text x="600" y="320" text-anchor="middle" font-family="Arial" font-size="64" font-weight="700" fill="#14532d">Matoshree Krushi</text>
+<text x="600" y="390" text-anchor="middle" font-family="Arial" font-size="28" fill="#39734a">Trusted Agriculture Partner</text>
+<text x="600" y="500" text-anchor="middle" font-family="Arial" font-size="90">🌱</text>
+</svg>

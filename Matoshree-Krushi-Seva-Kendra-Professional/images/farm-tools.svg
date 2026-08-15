@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#e9efdc"/><stop offset="1" stop-color="#f8fbf5"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#g)"/><circle cx="140" cy="120" r="130" fill="#16834a" opacity=".10"/><circle cx="1050" cy="620" r="170" fill="#a9d85e" opacity=".15"/>
+<text x="600" y="330" text-anchor="middle" font-family="Arial" font-size="64" font-weight="700" fill="#123f29">FARM PRODUCTS</text>
+<text x="600" y="390" text-anchor="middle" font-family="Arial" font-size="28" fill="#4c725a">Agriculture</text>
+<text x="600" y="520" text-anchor="middle" font-size="100">🧑‍🌾</text></svg>
